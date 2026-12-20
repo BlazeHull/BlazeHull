@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm BlazeHull 🎲
 
-<!--
-**BlazeHull/BlazeHull** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher who big on baking
 
-Here are some ideas to get you started:
+> Good evening! Computer engineering student • Python & PyTorch • Hungarian, Malay & a bit of Russian
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a researcher. Runs on caffeine and curiosity. Based in Porto Portugal.
+
+**What are you working on right now?**
+Building a local-first app; Exploring Linux.
+
+**What do you work with?**
+Ruby, Rust & WebAssembly, Python & Django, Python & pandas, HTML & CSS, TypeScript & React, Swift & iOS.
+
+_Thanks for stopping by!_
